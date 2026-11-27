@@ -1,0 +1,1 @@
+{"dependencies":{"adm-zip":"^0.5.10"},"description":"Personal single-user VLESS+WS node (xray-core) for HostStack","main":"start.js","name":"hoststack-xray","private":true,"scripts":{"start":"node start.js"},"version":"1.0.0"}
